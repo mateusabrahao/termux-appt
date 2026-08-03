@@ -100,7 +100,6 @@
                 (push min-to-app display-min-list)
                 (push (cadr appt) display-string-list))
               (when (zerop min-to-app)
-                (remhash appt-key my/appt-notified)
                 (setq appt-time-msg-list
                       (delete appt appt-time-msg-list)))))))
 
